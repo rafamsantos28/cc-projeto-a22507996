@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeto Cloud Computing | Rafael Santos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Projeto Cloud Computing</h1>
+    <p class="id">Rafael Santos &middot; a22507996</p>
+    <p class="versao">Versão <strong id="versao">v1.0</strong></p>
+
+    <h2>O caminho de um pedido</h2>
+    <ol class="caminho">
+      <li><span>Browser</span><small>pede https://app.DOMINIO.me</small></li>
+      <li><span>DNS</span><small>registo A &rarr; IP público da VM</small></li>
+      <li><span>Firewall da cloud</span><small>NSG: portas 22, 80, 443</small></li>
+      <li><span>Firewall da VM</span><small>UFW: 22, 80, 443</small></li>
+      <li><span>Nginx (HTTPS)</span><small>proxy inverso, porta 443</small></li>
+      <li><span>Contentor</span><small>nginx:alpine em 127.0.0.1:8080</small></li>
+    </ol>
+
+    <p class="hora">Página carregada no browser às <span id="hora">...</span></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
